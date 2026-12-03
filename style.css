@@ -1,0 +1,31 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100vh;
+  max-width: 1440px;
+  line-height: 1.5;
+  font-family: Arial, sans-serif;
+  margin-inline: auto;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 33px 164px;
+  /* gap: 30px; */
+  background-color: #fff;
+}
+
+header div {
+  display: flex;
+  gap: 30px;
+  color: #9597a5;
+}

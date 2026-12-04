@@ -349,3 +349,15 @@ button {
   margin-top: 60px;
   border-radius: 8px;
 }
+
+footer {
+  display: flex;
+  padding: 33px 164px;
+  justify-content: space-between;
+  background-color: #2d314d;
+}
+
+footer div {
+  display: flex;
+  gap: 15px;
+}

@@ -206,3 +206,63 @@ button {
   display: flex;
   justify-content: center;
 }
+
+.latest-div h2 {
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 40px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 64px; /* 160% */
+  letter-spacing: -0.714px;
+  margin-bottom: 52px;
+}
+.latest-container {
+  display: flex;
+  gap: 30px;
+  margin-top: 100px;
+  align-items: center;
+  justify-content: center;
+}
+
+.latest-photo img {
+  width: 306px;
+  margin-bottom: 24.19px;
+}
+
+.latest-photo p {
+  width: 102px;
+  height: 18px;
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 10px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 180% */
+  letter-spacing: -0.156px;
+  margin-bottom: 12px;
+}
+
+.latest-photo h2 {
+  width: 248.4px;
+  color: #2d314d;
+  font-family: "Public Sans";
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 300;
+  line-height: 20px; /* 125% */
+  letter-spacing: -0.286px;
+  margin-bottom: 16.08px;
+}
+
+.latest-photo .p1 {
+  width: 248.4px;
+  height: 72px;
+  color: #9597a5;
+  font-family: "Public Sans";
+  font-size: 13px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 18px; /* 138.462% */
+  letter-spacing: -0.203px;
+}

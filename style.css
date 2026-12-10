@@ -361,3 +361,210 @@ footer div {
   display: flex;
   gap: 15px;
 }
+
+@media (max-width: 768px) {
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  header {
+    padding: 20px;
+    align-items: center;
+  }
+
+  header div {
+    display: none;
+  }
+
+  .hero-section {
+    padding: 40px 20px;
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+    display: flex;
+    flex-direction: column-reverse;
+  }
+
+  .divi1 {
+    max-width: 100%;
+  }
+
+  .divi1 h2 {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  .divi1 p {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .divi2 img {
+    width: 100%;
+    height: auto;
+  }
+
+  .why-choose-section {
+    margin-top: 50px;
+    padding: 50px 20px;
+    text-align: center;
+  }
+
+  .divi3 h2 {
+    font-size: 30px;
+    line-height: 40px;
+  }
+
+  .divi3 p {
+    font-size: 15px;
+  }
+
+  .container {
+    flex-direction: column;
+    align-items: center;
+    gap: 45px;
+  }
+
+  .divi4 {
+    max-width: 100%;
+  }
+
+  .divi4 img {
+    margin-bottom: 20px;
+  }
+
+  .divi4 h2 {
+    margin-bottom: 15px;
+  }
+
+  .viedo-section {
+    padding: 20px;
+  }
+
+  .viedo-section video {
+    width: 100%;
+    height: auto;
+  }
+
+  .easybank-section {
+    padding: 40px 20px;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .easybank-section h2 {
+    font-size: 35px;
+  }
+
+  .table-container {
+    width: 100%;
+    font-size: 12px;
+  }
+
+  .table-container th {
+  }
+
+  .table-container td {
+    padding: 10px 60px;
+  }
+
+  .audio-section {
+    padding: 20px;
+  }
+
+  audio {
+    max-width: 100%;
+  }
+
+  .articles-section {
+    padding: 30px 20px;
+  }
+
+  .latest-div h2 {
+    font-size: 32px;
+    margin-bottom: 25px;
+  }
+
+  .latest-container {
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 35px;
+  }
+
+  .latest-photo {
+    width: 100%;
+  }
+
+  .latest-photo img {
+    width: 100%;
+    margin-bottom: 15px;
+  }
+
+  .latest-photo h2 {
+  }
+
+  .latest-photo .p1 {
+    width: 100%;
+    height: auto;
+  }
+
+  .contact-box {
+    padding: 25px 20px;
+  }
+
+  .contact-box form {
+    width: 100%;
+  }
+
+  .contact-box form input {
+    width: 100%;
+  }
+
+  .box-box1 {
+    align-items: flex-start;
+  }
+
+  .box-box1 label {
+    font-size: 13px;
+  }
+
+  .submit-btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 30px;
+  }
+
+  footer {
+    padding: 30px 20px;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+  }
+}
+
+@media (max-width: 400px) {
+  .divi1 h2 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+
+  .table-container {
+    font-size: 10px;
+  }
+
+  .table-container th {
+  }
+
+  .table-container td {
+    padding: 8px 4px;
+  }
+
+  .easybank-section {
+    padding: 30px 12px;
+  }
+  .fut-div {
+    display: flex;
+    flex-direction: column;
+  }
+}
